@@ -1,0 +1,125 @@
+{
+  "username": "EarlDeen-Kryptonia",
+  "name": "DEEN",
+  "role": "Software Developer | Technology Entrepreneur | Academic | AI & Digital Product Builder | Accountant",
+  "location": "World",
+  "photo": "profile/photo.jpg",
+  "photoFace": {
+    "cx": 0.52,
+    "cy": 0.36,
+    "width": 0.56,
+    "mask": {
+      "cx": 20,
+      "cy": 20.5,
+      "rx": 13.2,
+      "ry": 19.2,
+      "innerRx": 10.8,
+      "innerRy": 16.5,
+      "wall": 112
+    }
+  },
+  "about": [
+    {
+      "message": "building Drop | ChowBuy and lots more",
+      "when": "today"
+    },
+    {
+      "message": "Learning amazingly incredible stuff",
+      "when": "this week"
+    },
+    {
+      "message": "shipped about 2 projects",
+      "when": "last month"
+    },
+    {
+      "message": "I started Kryptonia",
+      "when": "2022"
+    }
+  ],
+  "stack": [
+    "TypeScript",
+    "JavaScript",
+    "Node.js",
+    "React",
+    "Cloudflare Workers",
+    "Supabase",
+    "PostgreSQL",
+    "Android",
+    "Figma",
+    "Vercel",
+    "GitHub Actions",
+    "Git",
+    "Resend",
+    "OneSignal",
+    "Python",
+    "Flutter"
+  ],
+  "projects": [
+    {
+      "name": "Drop",
+      "url": "https://github.com/EarlDeen-Kryptonia/Drop",
+      "description": "Ride-hailing platform running on Cloudflare Workers and Supabase.",
+      "language": "TypeScript",
+      "tags": [
+        "Cloudflare Workers",
+        "Supabase",
+        "Mobility"
+      ]
+    },
+    {
+      "name": "ChowBuy",
+      "url": "https://github.com/EarlDeen-Kryptonia/Chowbuy",
+      "description": "Food delivery startup with its own brand, app and investor pitch.",
+      "language": "TypeScript",
+      "tags": [
+        "Food Delivery",
+        "Startup",
+        "Mobile"
+      ]
+    },
+    {
+      "name": "Kryptlab",
+      "url": "https://github.com/EarlDeen-Kryptonia/kryptlab",
+      "description": "Nigeria-first multi-currency digital super-app.",
+      "language": "TypeScript",
+      "tags": [
+        "Super-app",
+        "Fintech",
+        "Nigeria"
+      ]
+    },
+    {
+      "name": "Atuspay",
+      "url": "https://github.com/EarlDeen-Kryptonia/Atuspay",
+      "description": "Fintech platform for loans and virtual cards.",
+      "language": "TypeScript",
+      "tags": [
+        "Fintech",
+        "Cards",
+        "Payments"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/earl_deen",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/EarlDeen-Kryptonia",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/REPLACE-ME",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:officialkryptonia@gmail.com",
+      "icon": "email"
+    }
+  ]
+}
