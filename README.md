@@ -6,10 +6,10 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" alt="Tech stack: TypeScript, JavaScript, Node.js, React, Cloudflare Workers, Supabase, PostgreSQL, Android, Figma, Vercel, GitHub Actions, Git, Resend, OneSignal, Python, Flutter" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="GitHub stats: Commits 535, PRs 165, Issues 0, Stars 3, Repos 6" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="GitHub stats: Commits 535, PRs 165, Issues 0, Stars 4, Repos 6" width="49%"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/langs-dark.svg"><img src="profile/cards/langs-light.svg" alt="Languages: Dart 25%, Blade 16%, PHP 16%, TypeScript 14%, Other 29%" width="49%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="Contribution graph. 3,305 contributions, current streak 4 days, longest streak 55 days" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="Contribution graph. 3,306 contributions, current streak 5 days, longest streak 55 days" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" alt="Projects" width="100%"></picture>
 
